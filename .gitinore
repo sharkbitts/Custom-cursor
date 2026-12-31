@@ -1,0 +1,9 @@
+# Windows junk files
+desktop.ini
+Thumbs.db
+*.lnk
+
+# Python cache (for Desktop_GlowTrail_Overlay.py)
+__pycache__/
+*.pyc
+*.pyo
