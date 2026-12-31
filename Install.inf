@@ -1,0 +1,68 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[SourceDisksNames]
+1 = "Aether Prism Glass Cursor Pack"
+
+[SourceDisksFiles]
+Normal.ani = 1
+Help.ani = 1
+Work.ani = 1
+Busy.ani = 1
+Cross.ani = 1
+Text.ani = 1
+Pen.ani = 1
+Unavailable.ani = 1
+Vert.ani = 1
+Horz.ani = 1
+Dgn1.ani = 1
+Dgn2.ani = 1
+Move.ani = 1
+Alternate.ani = 1
+Link.ani = 1
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavailable%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[Scheme.Cur]
+Normal.ani
+Help.ani
+Work.ani
+Busy.ani
+Cross.ani
+Text.ani
+Pen.ani
+Unavailable.ani
+Vert.ani
+Horz.ani
+Dgn1.ani
+Dgn2.ani
+Move.ani
+Alternate.ani
+Link.ani
+
+[Strings]
+CUR_DIR     = "Cursors\Aether Prism Glass"
+SCHEME_NAME = "Aether Prism Glass"
+pointer     = "Normal.ani"
+help        = "Help.ani"
+work        = "Work.ani"
+busy        = "Busy.ani"
+cross       = "Cross.ani"
+text        = "Text.ani"
+hand        = "Pen.ani"
+unavailable = "Unavailable.ani"
+vert        = "Vert.ani"
+horz        = "Horz.ani"
+dgn1        = "Dgn1.ani"
+dgn2        = "Dgn2.ani"
+move        = "Move.ani"
+alternate   = "Alternate.ani"
+link        = "Link.ani"
